@@ -29,8 +29,11 @@ fi
 here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 
 # On Windows, Claude Code runs the hooks through Git Bash; the .cmd finds and downloads the Windows Node.
+# cmd drops the outer quotes of a line that begins with one, which cuts a path with spaces when an argument has spaces too; call goes first.
+# With either variable set, Git Bash hands cmd a literal //c: cmd then opens a shell and reads the hook's payload as commands.
 case $(uname -s) in
-  MINGW*|MSYS*|CYGWIN*) exec "$here/construtor-ploomes.cmd" "$@" ;;
+  MINGW*|MSYS*) unset MSYS_NO_PATHCONV MSYS2_ARG_CONV_EXCL; exec cmd.exe //d //c call "$(cygpath -w "$here/construtor-ploomes.cmd")" "$@" ;;
+  CYGWIN*) exec "$here/construtor-ploomes.cmd" "$@" ;;
 esac
 server="$here/../dist/server.mjs"
 
