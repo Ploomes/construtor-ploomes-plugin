@@ -5,7 +5,7 @@ description: Explica o que dá para pedir ao Estúdio IA e os comandos do plugin
 
 # Estúdio IA help
 
-Answer in Brazilian Portuguese (pt-BR), in a few lines, and cover:
+Answer in a few lines, and cover:
 
 - What the person can ask for in the conversation: a **screen** (tela) inside the CRM, a **CPQ form** (formulário de CPQ) for a document template, a question about the account's settings, continuing an artifact that already exists in the CRM chat, viewing and **restoring versions** (restaurar versões), and **publishing** (publicar).
 - That the preview appears on a local page in the browser, with the version status and the Publish (Publicar) button; that each turn that changes the folder becomes a version in the account on its own; and that publishing always asks for confirmation.

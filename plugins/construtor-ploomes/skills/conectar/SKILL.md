@@ -5,7 +5,7 @@ description: Conecta a conta da Ploomes ao Estúdio IA, abrindo a página de log
 
 # Connect the Estúdio IA account
 
-Call `mcp__plugin_construtor-ploomes_ploomes-construtor__conectar_conta` without arguments and answer in Brazilian Portuguese (pt-BR), in a few lines:
+Call `mcp__plugin_construtor-ploomes_ploomes-construtor__conectar_conta` without arguments and answer in a few lines:
 
 - If it asks for the person's agreement with Ploomes' AI terms of use (the first use on this machine), do what it says: ask the question word for word and, only after the person answers "Concordo", go on as it says.
 - If it asks how the person wants to use the plugin, ask that question word for word, with its two answers in order, and call `conectar_conta` with the `modo` of their answer (`consultar` or `construir`), plus `aceite_termos: true` when they have just agreed with the terms.

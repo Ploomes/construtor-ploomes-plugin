@@ -5,7 +5,7 @@ description: Mostra a conta conectada ao Estúdio IA, a pasta desta conversa, o 
 
 # Estúdio IA status
 
-Call `mcp__plugin_construtor-ploomes_ploomes-construtor__account_info` and summarize it in a few lines, in Brazilian Portuguese (pt-BR):
+Call `mcp__plugin_construtor-ploomes_ploomes-construtor__account_info` and summarize it in a few lines:
 
 - the plugin version and its channel (production, dev or a branch channel with its name), exactly as the tool gives them;
 - the account and the user (and, if it is a regular user, that their key changes every time they sign in);
