@@ -1,0 +1,92 @@
+{
+  "mcpServers": {
+    "ploomes-construtor": {
+      "command": "./scripts/construtor-ploomes",
+      "args": ["router", "mcp"],
+      "cwd": ".",
+      "env": {
+        "CONSTRUTOR_PLOOMES_ASSISTANT": "codex"
+      },
+      "env_vars": ["XDG_CONFIG_HOME", "XDG_CACHE_HOME", "APPDATA", "LOCALAPPDATA", "DISPLAY", "WAYLAND_DISPLAY", "XDG_RUNTIME_DIR", "XDG_CURRENT_DESKTOP", "XDG_SESSION_TYPE", "DESKTOP_SESSION", "KDE_FULL_SESSION", "KDE_SESSION_VERSION", "XDG_DATA_DIRS", "BROWSER", "DBUS_SESSION_BUS_ADDRESS", "XAUTHORITY", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS", "DO_NOT_TRACK", "DISABLE_TELEMETRY", "CONSTRUTOR_PLOOMES_TELEMETRY", "CONSTRUTOR_PLOOMES_NODE", "PLOOMES_BUILDER_API_URL", "CODEX_HOME"],
+      "startup_timeout_sec": 300,
+      "tool_timeout_sec": 3600
+    },
+    "ploomes_api": {
+      "command": "./scripts/construtor-ploomes",
+      "args": ["router", "bridge", "ploomes_api"],
+      "cwd": ".",
+      "env": {
+        "CONSTRUTOR_PLOOMES_ASSISTANT": "codex"
+      },
+      "env_vars": ["XDG_CONFIG_HOME", "XDG_CACHE_HOME", "APPDATA", "LOCALAPPDATA", "DISPLAY", "WAYLAND_DISPLAY", "XDG_RUNTIME_DIR", "XDG_CURRENT_DESKTOP", "XDG_SESSION_TYPE", "DESKTOP_SESSION", "KDE_FULL_SESSION", "KDE_SESSION_VERSION", "XDG_DATA_DIRS", "BROWSER", "DBUS_SESSION_BUS_ADDRESS", "XAUTHORITY", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS", "DO_NOT_TRACK", "DISABLE_TELEMETRY", "CONSTRUTOR_PLOOMES_TELEMETRY", "CONSTRUTOR_PLOOMES_NODE", "PLOOMES_BUILDER_API_URL", "CODEX_HOME"],
+      "startup_timeout_sec": 3600,
+      "tool_timeout_sec": 3600
+    },
+    "ploomes_brain": {
+      "command": "./scripts/construtor-ploomes",
+      "args": ["router", "bridge", "ploomes_brain"],
+      "cwd": ".",
+      "env": {
+        "CONSTRUTOR_PLOOMES_ASSISTANT": "codex"
+      },
+      "env_vars": ["XDG_CONFIG_HOME", "XDG_CACHE_HOME", "APPDATA", "LOCALAPPDATA", "DISPLAY", "WAYLAND_DISPLAY", "XDG_RUNTIME_DIR", "XDG_CURRENT_DESKTOP", "XDG_SESSION_TYPE", "DESKTOP_SESSION", "KDE_FULL_SESSION", "KDE_SESSION_VERSION", "XDG_DATA_DIRS", "BROWSER", "DBUS_SESSION_BUS_ADDRESS", "XAUTHORITY", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS", "DO_NOT_TRACK", "DISABLE_TELEMETRY", "CONSTRUTOR_PLOOMES_TELEMETRY", "CONSTRUTOR_PLOOMES_NODE", "PLOOMES_BUILDER_API_URL", "CODEX_HOME"],
+      "startup_timeout_sec": 3600,
+      "tool_timeout_sec": 3600
+    },
+    "ploomes_flows": {
+      "command": "./scripts/construtor-ploomes",
+      "args": ["router", "bridge", "ploomes_flows"],
+      "cwd": ".",
+      "env": {
+        "CONSTRUTOR_PLOOMES_ASSISTANT": "codex"
+      },
+      "env_vars": ["XDG_CONFIG_HOME", "XDG_CACHE_HOME", "APPDATA", "LOCALAPPDATA", "DISPLAY", "WAYLAND_DISPLAY", "XDG_RUNTIME_DIR", "XDG_CURRENT_DESKTOP", "XDG_SESSION_TYPE", "DESKTOP_SESSION", "KDE_FULL_SESSION", "KDE_SESSION_VERSION", "XDG_DATA_DIRS", "BROWSER", "DBUS_SESSION_BUS_ADDRESS", "XAUTHORITY", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS", "DO_NOT_TRACK", "DISABLE_TELEMETRY", "CONSTRUTOR_PLOOMES_TELEMETRY", "CONSTRUTOR_PLOOMES_NODE", "PLOOMES_BUILDER_API_URL", "CODEX_HOME"],
+      "startup_timeout_sec": 3600,
+      "tool_timeout_sec": 3600
+    },
+    "aibuilder": {
+      "command": "./scripts/construtor-ploomes",
+      "args": ["router", "bridge", "aibuilder"],
+      "cwd": ".",
+      "env": {
+        "CONSTRUTOR_PLOOMES_ASSISTANT": "codex"
+      },
+      "env_vars": ["XDG_CONFIG_HOME", "XDG_CACHE_HOME", "APPDATA", "LOCALAPPDATA", "DISPLAY", "WAYLAND_DISPLAY", "XDG_RUNTIME_DIR", "XDG_CURRENT_DESKTOP", "XDG_SESSION_TYPE", "DESKTOP_SESSION", "KDE_FULL_SESSION", "KDE_SESSION_VERSION", "XDG_DATA_DIRS", "BROWSER", "DBUS_SESSION_BUS_ADDRESS", "XAUTHORITY", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS", "DO_NOT_TRACK", "DISABLE_TELEMETRY", "CONSTRUTOR_PLOOMES_TELEMETRY", "CONSTRUTOR_PLOOMES_NODE", "PLOOMES_BUILDER_API_URL", "CODEX_HOME"],
+      "startup_timeout_sec": 3600,
+      "tool_timeout_sec": 3600
+    },
+    "ploomes_credentials": {
+      "command": "./scripts/construtor-ploomes",
+      "args": ["router", "bridge", "ploomes_credentials"],
+      "cwd": ".",
+      "env": {
+        "CONSTRUTOR_PLOOMES_ASSISTANT": "codex"
+      },
+      "env_vars": ["XDG_CONFIG_HOME", "XDG_CACHE_HOME", "APPDATA", "LOCALAPPDATA", "DISPLAY", "WAYLAND_DISPLAY", "XDG_RUNTIME_DIR", "XDG_CURRENT_DESKTOP", "XDG_SESSION_TYPE", "DESKTOP_SESSION", "KDE_FULL_SESSION", "KDE_SESSION_VERSION", "XDG_DATA_DIRS", "BROWSER", "DBUS_SESSION_BUS_ADDRESS", "XAUTHORITY", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS", "DO_NOT_TRACK", "DISABLE_TELEMETRY", "CONSTRUTOR_PLOOMES_TELEMETRY", "CONSTRUTOR_PLOOMES_NODE", "PLOOMES_BUILDER_API_URL", "CODEX_HOME"],
+      "startup_timeout_sec": 3600,
+      "tool_timeout_sec": 3600
+    },
+    "ploomes_tasks": {
+      "command": "./scripts/construtor-ploomes",
+      "args": ["router", "bridge", "ploomes_tasks"],
+      "cwd": ".",
+      "env": {
+        "CONSTRUTOR_PLOOMES_ASSISTANT": "codex"
+      },
+      "env_vars": ["XDG_CONFIG_HOME", "XDG_CACHE_HOME", "APPDATA", "LOCALAPPDATA", "DISPLAY", "WAYLAND_DISPLAY", "XDG_RUNTIME_DIR", "XDG_CURRENT_DESKTOP", "XDG_SESSION_TYPE", "DESKTOP_SESSION", "KDE_FULL_SESSION", "KDE_SESSION_VERSION", "XDG_DATA_DIRS", "BROWSER", "DBUS_SESSION_BUS_ADDRESS", "XAUTHORITY", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS", "DO_NOT_TRACK", "DISABLE_TELEMETRY", "CONSTRUTOR_PLOOMES_TELEMETRY", "CONSTRUTOR_PLOOMES_NODE", "PLOOMES_BUILDER_API_URL", "CODEX_HOME"],
+      "startup_timeout_sec": 3600,
+      "tool_timeout_sec": 3600
+    },
+    "playwright": {
+      "command": "./scripts/construtor-ploomes",
+      "args": ["npx", "-y", "@playwright/mcp@0.0.78", "--headless", "--browser", "chrome", "--isolated", "--viewport-size", "1440x900", "--output-dir", "{data}/playwright"],
+      "cwd": ".",
+      "env": {
+        "CONSTRUTOR_PLOOMES_ASSISTANT": "codex"
+      },
+      "env_vars": ["XDG_CONFIG_HOME", "XDG_CACHE_HOME", "APPDATA", "LOCALAPPDATA", "DISPLAY", "WAYLAND_DISPLAY", "XDG_RUNTIME_DIR", "XDG_CURRENT_DESKTOP", "XDG_SESSION_TYPE", "DESKTOP_SESSION", "KDE_FULL_SESSION", "KDE_SESSION_VERSION", "XDG_DATA_DIRS", "BROWSER", "DBUS_SESSION_BUS_ADDRESS", "XAUTHORITY", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS", "DO_NOT_TRACK", "DISABLE_TELEMETRY", "CONSTRUTOR_PLOOMES_TELEMETRY", "CONSTRUTOR_PLOOMES_NODE", "PLOOMES_BUILDER_API_URL", "CODEX_HOME"],
+      "startup_timeout_sec": 300,
+      "tool_timeout_sec": 3600
+    }
+  }
+}

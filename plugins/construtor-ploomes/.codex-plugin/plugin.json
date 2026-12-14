@@ -1,0 +1,27 @@
+{
+  "name": "construtor-ploomes",
+  "version": "0.22.0",
+  "description": "Estúdio IA no Codex: crie telas, formulários de CPQ e fluxos no CRM de um cliente conversando, com preview local, uma versão a cada turno, o menu de versões e a publicação.",
+  "author": {
+    "name": "Ploomes"
+  },
+  "mcpServers": "./codex-mcp.json",
+  "skills": "./skills/",
+  "hooks": "./hooks/codex-hooks.json",
+  "interface": {
+    "displayName": "Estúdio IA",
+    "shortDescription": "Crie telas e formulários de CPQ no CRM da Ploomes",
+    "longDescription": "Você pede uma tela, um formulário de CPQ, uma configuração da conta ou um fluxo, e o agente constrói no CRM de um cliente da Ploomes. A prévia abre numa página local. Cada turno em que o agente escreve na pasta vira uma versão na conta, e a publicação é um botão na página, que sempre pede confirmação.",
+    "developerName": "Ploomes",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.ploomes.com/",
+    "defaultPrompt": [
+      "Crie uma tela com os negócios abertos do mês"
+    ]
+  }
+}

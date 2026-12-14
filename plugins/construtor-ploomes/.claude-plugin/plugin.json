@@ -1,7 +1,7 @@
 {
   "name": "construtor-ploomes",
   "displayName": "Estúdio IA",
-  "version": "0.21.0",
+  "version": "0.22.0",
   "description": "Estúdio IA no Claude Code: crie telas, formulários de CPQ e fluxos no CRM de um cliente conversando, com preview local, uma versão a cada turno, o menu de versões e a publicação.",
   "author": {
     "name": "Ploomes"
@@ -71,16 +71,6 @@
       "args": [
         "bridge",
         "ploomes_tasks"
-      ],
-      "env": {
-        "CONSTRUTOR_PLOOMES_DATA": "${CLAUDE_PLUGIN_DATA}"
-      }
-    },
-    "ploomes_mcp": {
-      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/construtor-ploomes",
-      "args": [
-        "bridge",
-        "ploomes_mcp"
       ],
       "env": {
         "CONSTRUTOR_PLOOMES_DATA": "${CLAUDE_PLUGIN_DATA}"

@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [{ "type": "command", "command": "\"${PLUGIN_ROOT}/scripts/construtor-ploomes\" hook session --assistant codex", "commandWindows": "& \"${PLUGIN_ROOT}/scripts/construtor-ploomes.cmd\" hook session --assistant codex", "timeout": 10 }] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "\"${PLUGIN_ROOT}/scripts/construtor-ploomes\" hook prompt --assistant codex", "commandWindows": "& \"${PLUGIN_ROOT}/scripts/construtor-ploomes.cmd\" hook prompt --assistant codex", "timeout": 10 }] }
+    ],
+    "PreToolUse": [
+      { "matcher": "^(Bash|apply_patch|mcp__(ploomes_construtor|ploomes_api|ploomes_brain|ploomes_flows|aibuilder|ploomes_credentials|ploomes_tasks)__.*|mcp__playwright__browser_(click|type|press_key|fill_form|select_option|drag|drop|evaluate|run_code_unsafe|file_upload))$", "hooks": [{ "type": "command", "command": "\"${PLUGIN_ROOT}/scripts/construtor-ploomes\" hook guard --assistant codex", "commandWindows": "& \"${PLUGIN_ROOT}/scripts/construtor-ploomes.cmd\" hook guard --assistant codex", "timeout": 15 }] }
+    ],
+    "PostToolUse": [
+      { "matcher": "^apply_patch$", "hooks": [{ "type": "command", "command": "\"${PLUGIN_ROOT}/scripts/construtor-ploomes\" hook wrote --assistant codex", "commandWindows": "& \"${PLUGIN_ROOT}/scripts/construtor-ploomes.cmd\" hook wrote --assistant codex", "timeout": 10 }] }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "\"${PLUGIN_ROOT}/scripts/construtor-ploomes\" hook stop --assistant codex", "commandWindows": "& \"${PLUGIN_ROOT}/scripts/construtor-ploomes.cmd\" hook stop --assistant codex", "timeout": 600 }] }
+    ]
+  }
+}
