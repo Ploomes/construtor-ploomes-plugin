@@ -58,6 +58,7 @@ Comandos do plugin (no Codex, são as skills `construtor-ploomes:…`, em `/skil
 - `/construtor-ploomes:ajuda`: o que dá para pedir e os comandos.
 - `/construtor-ploomes:artefatos`: as telas e os formulários de CPQ da conta.
 - `/construtor-ploomes:status`: a conta conectada, a pasta e a tela ativa.
+- `/construtor-ploomes:reportar-problema`: envia esta conversa e o registro do plugin ao time da Ploomes, para investigar um problema. Você confirma o envio na página do plugin Estúdio IA.
 
 ## Atualizações
 
