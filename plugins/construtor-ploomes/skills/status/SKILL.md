@@ -9,6 +9,7 @@ Call the `account_info` tool of the plugin's `ploomes-construtor` server and sum
 
 - the plugin version and its channel (production, dev or a branch channel with its name), exactly as the tool gives them;
 - the account and the user (and, if it is a regular user, that their key changes every time they sign in);
+- whether it is the default account or the own account of a folder, and which folder, as the tool says;
 - this conversation's folder;
 - the artifacts on this machine and the active one;
 - the builder API, its address and whether it answered (if it didn't, say that nothing can be saved or published now, and don't say the plugin is ready);
